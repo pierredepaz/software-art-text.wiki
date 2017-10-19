@@ -29,7 +29,7 @@
 * * in the case of **a piece of source code**, your work should be able to run without bugs. you are expected to use some print statements in order to express parts of your work to the user. another meaning of your work should be revealed as your user reads the source code.
 
 ## assignment 3
-
+### OUT/LOUD
 * **due thursday 12/13**
 * * write a piece of computational text to be performed on a stage by a robot.
 * * the piece could be a soliloquy, a narration, a dialogue, or a commentary.
