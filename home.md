@@ -18,6 +18,7 @@
  / [main website](https://github.com/michaelshiloh/PerformingRobots)
 
 ### student samples
+* [brooke hopkins](https://github.com/thatgracehuang/Performing-Robots) - white plastic hand robot - [image](https://github.com/pierredepaz/software-art-image/blob/master/assets/resources/img/brooke.JPG)
 * [grace huang](https://github.com/thatgracehuang/Performing-Robots) - plastic armed robot - [image](https://github.com/pierredepaz/software-art-image/blob/master/assets/resources/img/grace.JPG)
 * [claire neel](https://github.com/ClaireNeel/Performing-Robotics) - rotating dancing robot - [image](https://github.com/pierredepaz/software-art-image/blob/master/assets/resources/img/claire.JPG)
 * [lateefa almazrooei](https://github.com/Lateefa/PerformingRobots) - lost robot with a screen - [image](https://github.com/pierredepaz/software-art-image/blob/master/assets/resources/img/lateefa.JPG)
