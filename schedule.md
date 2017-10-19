@@ -1,10 +1,10 @@
-* [week 1](#week-1) - INTRODUCTION
-* [week 2](#week-2) - CUTS/PASTES
-* [week 3](#week-3) - GRAMMARS
-* [week 4](#week-4) - DIALOGUES
-* [week 5](#week-5) - HYPERTEXTS
-* [week 6](#week-6) - SOURCES
-* [week 7](#week-7) - FINALS
+* [week 1](#week-1) - introduction
+* [week 2](#week-2) - cuts/pastes
+* [week 3](#week-3) - grammars
+* [week 4](#week-4) - dialogues
+* [week 5](#week-5) - hypertexts
+* [week 6](#week-6) - sources
+* [week 7](#week-7) - finals
 
 ---
 ---
@@ -62,8 +62,10 @@
 * python ttsx
 
 #### thursday - 11/16
-##### first projects due - CUT UPS
+##### first projects due - cut/ups
 
+##### homework
+* anticipate the presentations of 11/23 and 11/25 by meeting with your collaborator from performing robots and working on a functional demonstration.
 
 ## week 4
 
@@ -107,7 +109,7 @@
 
 #### tuesday - 12/05
 
-#### second projects due
+#### second projects due - inter/active
 * work session for performing robots (speech or stage)
 
 #### thursday - 12/07
