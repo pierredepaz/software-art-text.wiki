@@ -1,0 +1,7 @@
+- [luize](https://luizerieksta.tumblr.com/)
+- [mei](https://mei2885.tumblr.com/)
+- [reine](https://reinesoftwareart.tumblr.com)
+- [andrija](http://theaestheticsofnarcissism.wordpress.com/)
+- [arantza](https://arantzardzm.tumblr.com)
+- [ali](https://alialdhaheri96.tumblr.com)
+- [mateo](https://www.instagram.com/explore/tags/softwareart_image/)
