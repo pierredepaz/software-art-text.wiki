@@ -10,23 +10,29 @@
 ---
 ## week 1
 
+##### homework
+* set up a class blog, and add it to [the wiki page](https://github.com/pierredepaz/software-art-text/wiki/blogs) -it can be the same as for [software art: image](https://github.com/pierredepaz/software-art-image/)
+* find one poem that you like, post about it on your blog and be prepared to discuss it in class. it can be in english, or in any language that you like.
+
 #### tuesday - 10/31
 * class introduction
-* introduction to python (input data, process data, output data) (scraping, markov chains, speech, environments, modules)
-* introduction to unix commands
-* discussion of performing robots collaboration
-
-##### homework
-* bring one poem that you like, post about it on your blog and be prepared to discuss it in class.
-
-#### thursday - 11/02
+* performing robots collaboration
 * readings
 * * virtual muse, charles o. hartman, chap 2.
 * * [on doubt](https://github.com/software-art-text/assets/master/blob/flusser_doubt.pdf), vilem flusser
-* class discussion
+* discussion
+* introduction to python
+* * input data, process data, output data
+* * environments, modules, scraping, markov chains, speech
+* first exercise: strachey's love letters.
 
-##### homework
-* post about your performing robots concept on your blog.
+#### thursday - 11/02
+**meeting at 10:25am in C3-029**
+* introduce concepts for performing robots collaboration
+* come into class with a strong concept that you have discussed with your collaborators. what is the main theme behind your vignette? what are some different ways that you can explore it?.
+* * you're expected to show **a moodboard** (a collection of found images/text/videos that represent the overall atmosphere and feeling that you're aiming for)
+* * as well as **sketches** (drawings/prototypes/montages you've made *yourself*)
+* * and **preliminary research** (diagrams/pseudo-code on how you're going to make it happen)
 
 
 ## week 2
@@ -37,15 +43,15 @@
 * * [the poetics of information overload](https://github.com/software-art-text/assets/master/blob/stephens_informationoverload.pdf)
 * * virtual muse, charles o. hartman, chap. 5.
 * overview of possible datasets
-* parsing the web in python
-
-* introduce concepts for performing robots collaboration
-* come into class with a strong concept that you have discussed with your collaborators. what is the main theme behind your vignette? what are some different ways that you can explore it?.
-* * you're expected to show **a moodboard**
-* * as well as **sketches** and **preliminary research** as to how you're going to make it happen!
+* scraping the web in python
+* * using [requests](http://docs.python-requests.org/en/master/)
+* * using [beautiful soup](https://www.crummy.com/software/BeautifulSoup/)
 
 #### thursday - 11/09
-* guest lecture - jill magi
+* **guest lecture** - jill magi
+* readings
+* * [what poetry does](https://www.poetryfoundation.org/harriet/2017/10/what-poetry-does-an-expanding-folder-of-notes)
+* * [relationships](https://www.poetryfoundation.org/poems/144476/relationships)
 
 ##### homework
 * create your own dataset (e.g. by parsing a website, loading your own text messages, cross-referencing two datasets)
@@ -62,7 +68,7 @@
 * python ttsx
 
 #### thursday - 11/16
-##### first projects due - cut/ups
+##### [first projects due - cut/ups](https://github.com/pierredepaz/software-art-text/wiki/assignments#cutup)
 
 ##### homework
 * anticipate the presentations of 11/23 and 11/25 by meeting with your collaborator from performing robots and working on a functional demonstration.
@@ -83,7 +89,7 @@
 
 ##### homework
 
-* be ready for saturday's presentation by making sure your visual set design is up to date.
+* be ready for saturday's presentation by making sure your visual set design is up to date and meeting with pierre if you need a refresher on openframeworks.
 
 
 ## week 5
