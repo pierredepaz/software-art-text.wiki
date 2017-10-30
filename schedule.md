@@ -19,7 +19,7 @@
 * performing robots collaboration
 * readings
 * * virtual muse, charles o. hartman, chap 2.
-* * [on doubt](https://github.com/software-art-text/assets/readings/master/blob/flusser_doubt.pdf), vilem flusser
+* * [on doubt](https://github.com/pierredepaz/software-art-text/blob/master/assets/readings/flusser_doubt.pdf), vilem flusser
 * discussion
 * introduction to python
 * * input data, process data, output data
@@ -39,8 +39,8 @@
 
 #### tuesday - 11/07
 * readings
-* * [a grammar for grep](https://github.com/software-art-text/assets/readings/master/blob/glazier_grammar.pdf)
-* * [the poetics of information overload](https://github.com/software-art-text/assets/readings/master/blob/stephens_informationoverload.pdf)
+* * [a grammar for grep](https://github.com/software-art-text/blob/master/assets/readings/glazier_grammar.pdf)
+* * [the poetics of information overload](https://github.com/software-art-text/blob/master/assets/readings/stephens_informationoverload.pdf)
 * * virtual muse, charles o. hartman, chap. 5.
 * overview of possible datasets
 * scraping the web in python
@@ -62,7 +62,7 @@
 
 #### tuesday - 11/14
 * readings
-* * [computation as figures of thought](https://github.com/software-art-text/assets/readings/master/blob/cramer_computation.pdf), florian cramer
+* * [computation as figures of thought](https://github.com/software-art-text/blob/master/assets/readings/cramer_computation.pdf), florian cramer
 * * virtual muse, charles o. hartman, chap. 6-7.
 * markov chains
 * python ttsx
@@ -77,8 +77,8 @@
 
 #### tuesday - 11/21
 * readings
-* * [ELIZA: a computer program for the study of natural language communication between man and machine](https://github.com/software-art-text/assets/readings/master/blob/weizenbaum_eliza.pdf), joseph weizenbaum
-* * [cybertext](https://github.com/software-art-text/assets/readings/master/blob/aarseth_cybertext.pdf), espen aarseth
+* * [ELIZA: a computer program for the study of natural language communication between man and machine](https://github.com/software-art-text/blob/master/assets/readings/weizenbaum_eliza.pdf), joseph weizenbaum
+* * [cybertext](https://github.com/software-art-text/blob/master/assets/readings/aarseth_cybertext.pdf), espen aarseth
 * building a bot
 
 ##### homework
