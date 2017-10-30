@@ -3,7 +3,6 @@
 * [daniel temkin](http://esoteric.codes)
 * [katie rose pipkin](http://katierosepipkin.com/)
 * [todd anderson](https://toddwords.com/)
-* [krishan mistry](http://www.poetmistry.com/)
 * [porpentine](http://slimedaughter.com/)
 * [darius kazemi](http://tinysubversions.com/)
 * [jackson mclow](https://www.thing.net/~grist/l&d/lmaclow1.htm)
