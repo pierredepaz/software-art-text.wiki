@@ -5,7 +5,7 @@
 - [schedule](https://github.com/pierredepaz/software-art-text/wiki/schedule)
 - [homework](https://github.com/pierredepaz/software-art-text/wiki/homework)
 - [assignments](https://github.com/pierredepaz/software-art-text/wiki/assignments)
-- [artists](https://github.com/pierredepaz/software-art-text/wiki/artists)
+- [writers](https://github.com/pierredepaz/software-art-text/wiki/writers)
 - [code help](https://github.com/pierredepaz/software-art-text/wiki/code-help)
 - [blogs](https://github.com/pierredepaz/software-art-text/wiki/blogs)
 
