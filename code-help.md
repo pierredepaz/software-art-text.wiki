@@ -1,0 +1,1 @@
+* [wordnik](http://developer.wordnik.com/) - an API for word analysis.
