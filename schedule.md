@@ -38,10 +38,15 @@
 ## week 2
 
 #### tuesday - 11/07
+
+* homework
+* * find a textual dataset on the internet that you think is interesting (get inspiration from [these](https://github.com/pierredepaz/software-art-text/wiki/datasets) but feel free to think outside the box!)
+* * post samples of it on your blog and explain why it would be a good raw material for a computational poem.
+
 * readings
-* * [a grammar for grep](https://github.com/software-art-text/blob/master/assets/readings/glazier_grammar.pdf)
-* * [the poetics of information overload](https://github.com/software-art-text/blob/master/assets/readings/stephens_informationoverload.pdf)
-* * virtual muse, charles o. hartman, chap. 5.
+* * [a grammar for grep](https://github.com/pierredepaz/software-art-text/blob/master/assets/readings/glazier_grep.pdf)
+* * [the poetics of information overload](https://github.com/pierredepaz/software-art-text/blob/master/assets/readings/stephens_informationoverload.pdf)
+* * [virtual muse](http://bigassmessage.com/4e98f), charles o. hartman, chap. 5.
 * overview of possible datasets
 * scraping the web in python
 * * using [requests](http://docs.python-requests.org/en/master/)
@@ -53,17 +58,18 @@
 * * [what poetry does](https://www.poetryfoundation.org/harriet/2017/10/what-poetry-does-an-expanding-folder-of-notes)
 * * [relationships](https://www.poetryfoundation.org/poems/144476/relationships)
 
-##### homework
-* create your own dataset (e.g. by parsing a website, loading your own text messages, cross-referencing two datasets)
-* post about it on your blog and add it to the class github
-
 
 ## week 3
 
 #### tuesday - 11/14
+
+##### homework
+* create your own dataset (e.g. by parsing a website, loading your own text messages, cross-referencing two datasets)
+* post about it on your blog and add it to the class github
+
 * readings
-* * [computation as figures of thought](https://github.com/software-art-text/blob/master/assets/readings/cramer_computation.pdf), florian cramer
-* * virtual muse, charles o. hartman, chap. 6-7.
+* * [computation as figures of thought](https://github.com/pierredepaz/software-art-text/blob/master/assets/readings/cramer_computation.pdf), florian cramer
+* * [virtual muse](http://bigassmessage.com/4e98f), charles o. hartman, chap. 6-7.
 * markov chains
 * python ttsx
 
@@ -71,14 +77,15 @@
 ##### [first projects due - cut/ups](https://github.com/pierredepaz/software-art-text/wiki/assignments#cutup)
 
 ##### homework
-* anticipate the presentations of 11/23 and 11/25 by meeting with your collaborator from performing robots and working on a functional demonstration.
+* read/play one of the [interactive fictions](https://github.com/pierredepaz/software-art-text/wiki/interactive-fictions).
+* blog about it. what did you like? what did you not like? what was your favorite moment? what did interactivity add? what did it remove?
 
 ## week 4
 
 #### tuesday - 11/21
 * readings
-* * [ELIZA: a computer program for the study of natural language communication between man and machine](https://github.com/software-art-text/blob/master/assets/readings/weizenbaum_eliza.pdf), joseph weizenbaum
-* * [cybertext](https://github.com/software-art-text/blob/master/assets/readings/aarseth_cybertext.pdf), espen aarseth
+* * [ELIZA: a computer program for the study of natural language communication between man and machine](https://github.com/pierredepaz/software-art-text/blob/master/assets/readings/weizenbaum_eliza.pdf), joseph weizenbaum
+* * [cybertext](https://github.com/pierredepaz/software-art-text/blob/master/assets/readings/aarseth_cybertext.pdf), espen aarseth
 * building a bot
 
 ##### homework
@@ -86,10 +93,6 @@
 
 #### thursday - 11/23
 * come into class ready to demo the *internal* aspect of your vignette. what is the performer thinking? what is she/he/it feeling? how does its physical expression complement its verbal expression?
-
-##### homework
-
-* be ready for saturday's presentation by making sure your visual set design is up to date and meeting with pierre if you need a refresher on openframeworks.
 
 
 ## week 5
@@ -107,7 +110,7 @@
 
 * readings
 * * [code poems]()
-* * #!, nick montfort
+* * [#!](http://bigassmessage.com/4e98f), nick montfort
 * source code poetry
 
 
