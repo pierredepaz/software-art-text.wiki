@@ -10,3 +10,4 @@
 * [enron emails](https://www.newyorker.com/magazine/2017/07/24/what-the-enron-e-mails-say-about-us)
 * [blog posts](http://wefeelfine.org/index.html)
 * [data dumped](https://itp.nyu.edu/adjacent/data-dumped/)
+* [hindsight is always 20/20](http://hindsightisalways2020.net/)
