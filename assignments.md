@@ -1,6 +1,7 @@
 * [assignment 1](#assignment-1) - cut/up
 * [assignment 2](#assignment-2) - inter/active
 * [assignment 3](#assignment-3) - out/loud
+* [performance](#performance) - performance
 
 ---
 
@@ -35,3 +36,11 @@
 * * the piece could be a soliloquy, a narration, a dialogue, or a commentary.
 * * think of what the robot represents, and what/who the robot is.
 * * do you complement it by underlining its features? do you create tension through contrast? is it telling the story of the robot? is it telling the story of the world in which the robot lives?
+
+## performance
+#### additional guidelines
+* the output must be generated through multiple lines of code (i.e not simply 'movie.play()`).
+* you can use external assets but cannot use them as such. they need to be manipulated by code that you wrote.
+* you can either control the image or the text live, or compose a sequence that will run on its own on the day of the performance.
+* the text *must* be spoken out loud, either through the robot or through the stage laptop.
+* if you want music, that music should be composed through code and not just `soundfile.play()`.
