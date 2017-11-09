@@ -14,7 +14,7 @@
 # performing robots
 
 
-[timeline](https://github.com/pierredepaz/software-art-image/wiki/Performing-Robots-x-Software-Art---timeline)
+[timeline](https://github.com/pierredepaz/software-art-image/wiki/Performing-Robots-x-Software-Art---timeline) / [creative constraints](https://github.com/pierredepaz/software-art-image/wiki/creative-constraints)
  / [main website](https://github.com/michaelshiloh/PerformingRobots)
 
 ### student samples
