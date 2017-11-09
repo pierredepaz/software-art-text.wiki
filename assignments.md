@@ -10,7 +10,7 @@
 * **due thursday 11/16**
 * * create a dataset by parsing a website
 * * set a particular filter to cut up and paste selected parts of your dataset
-* * set another filter to cut up and paste selected parts of your dataset
+* * set a different filter to cut up and paste selected parts of your dataset
 * * be ready to have it read out loud in class (either by you, by someone else, or by a text-to-speech library)
 
 
