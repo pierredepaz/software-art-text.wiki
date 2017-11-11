@@ -1,1 +1,6 @@
-* list
+* [howling dogs](http://aliendovecote.com/uploads/twine/howling%20dogs.html#2m)
+* [wfp](https://pierredepaz.net/-/who/)
+* [empress](http://aliendovecote.com/uploads/twine/empress/empress.html)
+* [zork](http://web-adventures.org/cgi-bin/webfrotz?s=ZorkDungeon&n=30693)
+* [the chinese room](http://iplayif.com/?story=http%3A%2F%2Fwww.ifarchive.org%2Fif-archive%2Fgames%2Fcompetition2007%2Fglulx%2Fchineseroom%2FThe%2520Chinese%2520Room.ulx)
+* [photopia](http://adamcadre.ac./if/photopia.html)
