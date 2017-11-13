@@ -67,20 +67,29 @@
 * create your own dataset (e.g. by parsing a website, loading your own text messages, cross-referencing two datasets)
 * post about it on your blog and add it to the class github
 
-* readings
-* * [computation as figures of thought](https://github.com/pierredepaz/software-art-text/blob/master/assets/readings/cramer_computation.pdf), florian cramer
-* * [virtual muse](http://bigassmessage.com/4e98f), charles o. hartman, chap. 6-7.
-* markov chains
-* python ttsx
+* python libraries
+* * textblob
+* * wordnik
+* * python ttsx
+
+* **guest lecture: jill magi**
+
+* time to review, work on your final projects
 
 #### thursday - 11/16
 ##### [first projects due - cut/ups](https://github.com/pierredepaz/software-art-text/wiki/assignments#cutup)
 
+* readings
+* * [computation as figures of thought](https://github.com/pierredepaz/software-art-text/blob/master/assets/readings/cramer_computation.pdf), florian cramer
+* * [virtual muse](http://bigassmessage.com/4e98f), charles o. hartman, chap. 6-7.
+
+* markov chains
+
+## week 4
+
 ##### homework
 * read/play one of the [interactive fictions](https://github.com/pierredepaz/software-art-text/wiki/interactive-fictions).
 * blog about it. what did you like? what did you not like? what was your favorite moment? what did interactivity add? what did it remove?
-
-## week 4
 
 #### tuesday - 11/21
 * readings
