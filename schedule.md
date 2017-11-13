@@ -95,7 +95,7 @@
 * readings
 * * [ELIZA: a computer program for the study of natural language communication between man and machine](https://github.com/pierredepaz/software-art-text/blob/master/assets/readings/weizenbaum_eliza.pdf), joseph weizenbaum
 * * [cybertext](https://github.com/pierredepaz/software-art-text/blob/master/assets/readings/aarseth_cybertext.pdf), espen aarseth
-* building a bot
+* making interactive fictions
 
 ##### homework
 * make sure that your speech program is loaded on the robot and ready for presentation.
