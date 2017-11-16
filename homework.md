@@ -12,7 +12,7 @@
 * read/play an interactive fiction from the interaction page
 * post about it on your blog
 ---
-* using all three concepts in class, generate three short paragraphs (two to five sentences)
+* using all three concepts in class, generate three short paragraphs (three to six sentences)
 * * one using an existing sentence and replacing synonyms with wordnet
 * * one using an existing sentence and replacing random words with wordnik
 * * one using markov chains to create a whole new sentence structure and using words either from an existing dataset
