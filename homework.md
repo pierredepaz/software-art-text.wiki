@@ -9,7 +9,14 @@
 * post about it on your blog and add it to the class github
 
 #### due 11/21
-* anticipate the presentations of 11/23 and 11/25 by meeting with your collaborator from performing robots and working on a functional demonstration.
+* read/play an interactive fiction from the interaction page
+* post about it on your blog
+---
+* using all three concepts in class, generate three short paragraphs (two to five sentences)
+* * one using an existing sentence and replacing synonyms with wordnet
+* * one using an existing sentence and replacing random words with wordnik
+* * one using markov chains to create a whole new sentence structure and using words either from an existing dataset
+* post it on your blog
 
 #### due 11/23
 * make sure that your speech program is loaded on the robot and ready for presentation.
