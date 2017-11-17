@@ -1,6 +1,6 @@
 - [luize](https://luizerieksta.tumblr.com/)
 - [mei](https://mei2885.tumblr.com/)
-- [reine](https://reinesoftwareart.tumblr.com)
+- [reine](https://reinesoftwaretext.tumblr.com/)
 - [andrija](http://theaestheticsofnarcissism.wordpress.com/)
 - [arantza](https://arantzardzm.tumblr.com)
 - [ali](https://alialdhaheri96.tumblr.com)
