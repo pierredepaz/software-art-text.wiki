@@ -90,6 +90,12 @@
 ##### homework
 * read/play one of the [interactive fictions](https://github.com/pierredepaz/software-art-text/wiki/interactive-fictions).
 * blog about it. what did you like? what did you not like? what was your favorite moment? what did interactivity add? what did it remove?
+---
+* using all three concepts in class, generate three short paragraphs (three to six sentences)
+* * one using an existing sentence and replacing synonyms with wordnet
+* * one using an existing sentence and replacing random words with wordnik
+* * one using markov chains to create a whole new sentence structure and using words either from an existing dataset
+* post it on your blog
 
 #### tuesday - 11/21
 * readings
