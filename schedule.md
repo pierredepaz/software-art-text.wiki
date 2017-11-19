@@ -103,6 +103,8 @@
 * * [cybertext](https://github.com/pierredepaz/software-art-text/blob/master/assets/readings/aarseth_cybertext.pdf), espen aarseth
 * making interactive fictions
 
+---
+
 ##### homework
 * make sure that your speech program is loaded on the robot and ready for presentation.
 
