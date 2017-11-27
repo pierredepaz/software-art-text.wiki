@@ -126,7 +126,7 @@
 #### tuesday - 11/28
 
 * readings
-* * [code poems]()
+* * [code poems](https://github.com/pierredepaz/software-art-text/blob/master/assets/readings/bertram_codepoems.pdf)
 * * [#!](http://bigassmessage.com/4e98f), nick montfort
 * source code poetry
 
