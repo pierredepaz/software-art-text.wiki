@@ -16,6 +16,7 @@
 * [ilya zaremsbky](http://www.thewilycodger.com/)
 * [file - electronic language international festival](http://file.org.br/)
 * [nancy maura flude](http://sister0.org/)
+* [ism | she](http://sister0.org/?ism-breath-she/)
 * [ben esposito](http://torahhorse.com/Brooklyn-Trash-King-1)
 * [judy malloy](https://www.well.com/user/jmalloy/luminous_landscape/)
 * [young-hae chang](http://www.yhchang.com/)
